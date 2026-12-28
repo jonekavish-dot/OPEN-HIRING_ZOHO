@@ -102,4 +102,4 @@ Choose the correct option:
 | Q5 | Logical Deduction | 3 | Yes (`(c)`) | 3 / 3 |
 | **Total** | | **15** | **5 / 5** | **15 / 15** *(reference)* |
 
-- **Self-Attempt Time Taken:** `[Pending – record if taking a timed personal attempt]`
+- **Self-Reported Section Score:** `12 / 15` *(Total assessment time: `25 minutes`)*

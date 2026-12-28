@@ -58,7 +58,7 @@ Completed a 50-mark beginner-friendly baseline assessment with all answers, expl
 - **Section C – Logical Reasoning (15 marks):** [`Day-01/logical_reasoning.md`](./Day-01/logical_reasoning.md) covering number series, odd one out, alphabetical coding, direction sense, and logical deduction (5/5 answered with step-by-step reasoning).
 - **Separate Answer Key:** [`Day-01/answer_key.md`](./Day-01/answer_key.md).
 
-**Status:** All 20 questions and 5 coding exercises completed and verified (`28/28` Day 1 coding test cases passed). Personal timed self-attempt score remains marked `[Pending]` rather than fabricated.
+**Status:** All 20 questions and 5 coding exercises completed and verified (`28/28` Day 1 coding test cases passed). Self-reported baseline score recorded: **`42 / 50` (`84%`)** in **`25 minutes`** (confidence: `4 / 5`).
 
 ---
 
@@ -133,14 +133,17 @@ Workflow guide: [`Day-05/github_workflow.md`](./Day-05/github_workflow.md)
 
 ## 9. Assessment Results (Day 1)
 
-> All answers and Python coding solutions are completed and verified as reference solutions (`50 / 50`). Personal timed self-attempt time and score are left `[Pending]` rather than fabricated.
+> Reference solutions are verified at `50 / 50`. The self-reported baseline column reflects the user-submitted score (`42 / 50`, `84%`, `25 minutes`, confidence `4 / 5`).
 
-| Section | Max Marks | Completed | Reference Verified | Personal Timed Score |
+| Section | Max Marks | Completed | Reference Verified | Self-Reported Score |
 | :--- | :---: | :---: | :---: | :---: |
-| Section A – Python Fundamentals | 10 | 10 / 10 | 10 / 10 | `[Pending]` |
-| Section B – Coding Exercises | 25 | 5 / 5 (28/28 tests pass) | 25 / 25 | `[Pending]` |
-| Section C – Logical Reasoning | 15 | 5 / 5 | 15 / 15 | `[Pending]` |
-| **Total** | **50** | **20 / 20** | **50 / 50 (100%)** | **`[Pending] / 50`** |
+| Section A – Python Fundamentals | 10 | 10 / 10 | 10 / 10 | 10 / 10 |
+| Section B – Coding Exercises | 25 | 5 / 5 (28/28 tests pass) | 25 / 25 | 20 / 25 |
+| Section C – Logical Reasoning | 15 | 5 / 5 | 15 / 15 | 12 / 15 |
+| **Total** | **50** | **20 / 20** | **50 / 50 (100%)** | **42 / 50 (84%)** |
+
+- **Time Taken:** `25 minutes`
+- **Confidence Rating:** `4 / 5`
 
 ---
 
@@ -168,7 +171,7 @@ Workflow guide: [`Day-05/github_workflow.md`](./Day-05/github_workflow.md)
 
 - **Environment Readiness:** Complete and verified (`Python 3.14.3`, VS Code `1.149.0`, Git `2.53.0`, GitHub CLI `2.93.0`).
 - **Implementation Readiness (Days 1–4):** All 15 Python scripts pass syntax validation and normal/edge/invalid input tests (`28/28` Day 1 tests + `35/35` Day 4 tests + Day 2 & Day 3 verification).
-- **Day 1 Assessment Reference Solutions:** Complete (`50 / 50` verified); personal timed score `[Pending]` until replaced with an independent attempt.
+- **Day 1 Assessment:** Reference solutions verified (`50 / 50`); self-reported baseline score **`42 / 50` (`84%`)** in `25 minutes` (confidence `4 / 5`).
 - **Evidence Screenshots:** `22 / 22 uploaded` (all Days 1–5 screenshots captured manually and pushed to GitHub).
 
 ---
@@ -206,6 +209,4 @@ See [`Evidences/README.md`](./Evidences/README.md) for capture guidelines.
 
 ## 14. Conclusion
 
-The Week 1 codebase, Day 1 reference answers and verified coding solutions, environment verification, Day 3 and Day 4 tested Python exercises, all **22 / 22** Days 1–5 screenshots, structured documentation, and GitHub repository workflow are complete and published at `https://github.com/jonekavish-dot/OPEN-HIRING_ZOHO`.
-
-*(Optional)* Replace the `[Pending]` personal timed score fields in `Day-01/baseline_assessment.md` if you record an independent timed attempt.
+The Week 1 codebase, Day 1 baseline score (`42 / 50`, `84%`, `25 mins`) and verified solutions, environment verification, Day 3 and Day 4 tested Python exercises, all **22 / 22** Days 1–5 screenshots, structured documentation, and GitHub repository workflow are complete and published at `https://github.com/jonekavish-dot/OPEN-HIRING_ZOHO`.

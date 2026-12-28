@@ -33,7 +33,7 @@ Complete the mandatory Week 1 deliverable by organizing the full project structu
 | Full folder structure (`Day-01` to `Day-05`, `Evidences`) present | Done | Verified locally |
 | All 15 Python files pass syntax check (`ast.parse`) | Done | Zero syntax errors |
 | Day 1–4 executable scripts tested (valid, edge, invalid inputs) | Done | Outputs recorded verbatim in Day 2–4 reports |
-| Day 1 baseline assessment answers & coding solutions | Done | All 20 reference answers and 5 coding solutions implemented (28/28 tests pass); personal timed score left pending |
+| Day 1 baseline assessment answers & coding solutions | Done | Reference solutions verified (`28/28` tests pass); self-reported score recorded (`42 / 50`, `84%`, `25 mins`) |
 | Manual execution screenshots added to `Evidences/` | Done | All 22 screenshots for Days 1–5 uploaded and indexed |
 | Git commits for Days 1–4 created locally | Done | `6b6722f`, `89d3a65`, `21c22da`, `942b003` |
 | Final Day 5 commit & push to `origin main` | Done | Published and verified on `https://github.com/jonekavish-dot/OPEN-HIRING_ZOHO` |
@@ -53,4 +53,4 @@ git status
 
 ## 5. Completion Status
 
-All Week 1 code, reports, Day 1 reference solutions, and **22 / 22** manual screenshots across Days 1–5 are uploaded and indexed. Only an optional personal timed self-attempt score update remains if you decide to replace the `[Pending]` diagnostic fields in `Day-01/baseline_assessment.md`.
+All Week 1 code, reports, Day 1 reference solutions and self-reported baseline score (`42 / 50`, `84%`, `25 mins`), and **22 / 22** manual screenshots across Days 1–5 are complete, indexed, and published on GitHub.

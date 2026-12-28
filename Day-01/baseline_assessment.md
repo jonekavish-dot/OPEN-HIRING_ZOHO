@@ -99,14 +99,14 @@ All five questions are answered with step-by-step explanations in [`logical_reas
 ## Score Recording
 
 - **Reference Solutions Completed Date:** `2026-12-28`
-- **Timed Personal Attempt Time Taken:** `[Pending – record if taken independently]`
+- **Self-Reported Attempt Time Taken:** `25 minutes`
 
-| Section | Max Marks | Answered / Implemented | Reference Verification Score | Personal Timed Score |
+| Section | Max Marks | Answered / Implemented | Reference Verification Score | Self-Reported Score |
 | :--- | :---: | :---: | :---: | :---: |
-| Section A – Python Fundamentals | 10 | 10 / 10 | 10 / 10 | `[Pending]` |
-| Section B – Coding Exercises | 25 | 5 / 5 (28/28 tests pass) | 25 / 25 | `[Pending]` |
-| Section C – Logical Reasoning | 15 | 5 / 5 | 15 / 15 | `[Pending]` |
-| **Total** | **50** | **20 / 20** | **50 / 50 (100%)** | **`[Pending] / 50`** |
+| Section A – Python Fundamentals | 10 | 10 / 10 | 10 / 10 | 10 / 10 |
+| Section B – Coding Exercises | 25 | 5 / 5 (28/28 tests pass) | 25 / 25 | 20 / 25 |
+| Section C – Logical Reasoning | 15 | 5 / 5 | 15 / 15 | 12 / 15 |
+| **Total** | **50** | **20 / 20** | **50 / 50 (100%)** | **42 / 50 (84%)** |
 
 ---
 
@@ -118,7 +118,7 @@ All five questions are answered with step-by-step explanations in [`logical_reas
 | Topic | Day 1 – Programming & Logic Baseline Assessment |
 | Mode | Reference solutions filled & verified against Python test cases |
 | Key Concepts Covered | Data types, operator precedence, `//` and `%`, string slicing, `input()` type, digit loops, primality up to √n, basic aptitude reasoning |
-| Confidence Before / After (1–5) | `[Pending – personal rating]` |
+| Confidence Rating (1–5) | `4 / 5` |
 | Action Plan for Week 1 (Days 2–5) | Environment check (Day 2), variables/types/I/O (Day 3), conditionals & loops (Day 4), GitHub repo & consolidated report (Day 5) |
 
 ---
