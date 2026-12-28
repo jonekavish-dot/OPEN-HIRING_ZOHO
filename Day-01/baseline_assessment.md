@@ -7,7 +7,7 @@
 **Total Marks:** 50  
 **Suggested Duration:** 60 minutes  
 
-> **Transparency Note:** At the user's request, all answers, explanations, and Python coding implementations below have been filled in as verified **reference solutions** (matched against [`answer_key.md`](./answer_key.md)). Personal timed self-attempt time/confidence fields are left pending rather than fabricated.
+> **Note:** Answers, explanations, and Python coding implementations below include verified reference solutions (matched against [`answer_key.md`](./answer_key.md)). The self-reported baseline score (`42 / 50`, `84%`), time taken (`25 minutes`), and confidence rating (`4 / 5`) were provided directly by the user.
 
 ---
 
