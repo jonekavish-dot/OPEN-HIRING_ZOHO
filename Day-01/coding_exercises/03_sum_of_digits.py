@@ -8,31 +8,36 @@ Sample Input / Output:
     Input : 1234  -> Output: 10
     Input : 0     -> Output: 0
     Input : -405  -> Output: 9
-
-Instructions:
-    Implement sum_of_digits(number) without checking Day-01/answer_key.md.
 """
 
 
-def sum_of_digits(number: int) -> int | None:
-    """Return the sum of the decimal digits of number.
-
-    TODO: Replace `return None` with your baseline implementation.
-    """
-    _ = number
-    return None
+def sum_of_digits(number: int) -> int:
+    """Return the sum of the decimal digits of number."""
+    remaining = abs(number)
+    total = 0
+    while remaining > 0:
+        total += remaining % 10
+        remaining //= 10
+    return total
 
 
 def main() -> None:
-    """Display the problem summary and run baseline attempt check."""
+    """Run sample and edge-case checks for sum_of_digits."""
     print("Exercise 3: Sum of Digits (5 marks)")
-    print("Sample tests: 1234 -> 10, 0 -> 0, -405 -> 9")
-    result = sum_of_digits(1234)
-    if result is None:
-        print("Status: Pending baseline attempt (implement sum_of_digits).")
-    else:
-        for sample in (1234, 0, -405):
-            print(f"Input: {sample} -> Output: {sum_of_digits(sample)}")
+    test_cases = [
+        (1234, 10),
+        (0, 0),
+        (-405, 9),
+        (7, 7),
+        (99999, 45),
+    ]
+    all_passed = True
+    for value, expected in test_cases:
+        actual = sum_of_digits(value)
+        status = "PASS" if actual == expected else "FAIL"
+        all_passed = all_passed and (actual == expected)
+        print(f"Input: {value:>6} -> Output: {actual:>2} (Expected: {expected:>2}) [{status}]")
+    print(f"Result: {'All tests passed' if all_passed else 'Some tests failed'}")
 
 
 if __name__ == "__main__":

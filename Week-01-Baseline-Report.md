@@ -46,14 +46,19 @@ Full details: [`Day-02/environment_setup.md`](./Day-02/environment_setup.md)
 
 ## 4. Day 1 – Baseline Assessment
 
-Prepared a 50-mark beginner-friendly baseline assessment without answers placed inline beneath the questions:
+Completed a 50-mark beginner-friendly baseline assessment with all answers, explanations, and Python implementations filled in as verified reference solutions:
 
-- **Section A – Python Fundamentals (10 marks):** [`Day-01/baseline_assessment.md`](./Day-01/baseline_assessment.md) and runnable prompt script [`Day-01/python_fundamentals.py`](./Day-01/python_fundamentals.py) covering variables/data types, arithmetic operators, floor division/modulus, string operations, and input/output.
-- **Section B – Coding Exercises (25 marks):** Five runnable starter templates in `Day-01/coding_exercises/` (Even or Odd, Largest of Three, Sum of Digits, Reverse a Number, Prime Number Checker).
-- **Section C – Logical Reasoning (15 marks):** [`Day-01/logical_reasoning.md`](./Day-01/logical_reasoning.md) covering number series, odd one out, alphabetical coding, direction sense, and logical deduction.
-- **Separate Answer Key:** [`Day-01/answer_key.md`](./Day-01/answer_key.md) (kept separate for honest self-evaluation after attempting).
+- **Section A – Python Fundamentals (10 marks):** [`Day-01/baseline_assessment.md`](./Day-01/baseline_assessment.md) and runnable script [`Day-01/python_fundamentals.py`](./Day-01/python_fundamentals.py) covering variables/data types, arithmetic operators, floor division/modulus, string operations, and input/output (10/10 answered).
+- **Section B – Coding Exercises (25 marks):** Five completed and verified Python solutions in `Day-01/coding_exercises/`:
+  - `01_even_or_odd.py` — 5/5 passed
+  - `02_largest_of_three.py` — 5/5 passed
+  - `03_sum_of_digits.py` — 5/5 passed
+  - `04_reverse_number.py` — 5/5 passed
+  - `05_prime_checker.py` — 8/8 passed
+- **Section C – Logical Reasoning (15 marks):** [`Day-01/logical_reasoning.md`](./Day-01/logical_reasoning.md) covering number series, odd one out, alphabetical coding, direction sense, and logical deduction (5/5 answered with step-by-step reasoning).
+- **Separate Answer Key:** [`Day-01/answer_key.md`](./Day-01/answer_key.md).
 
-**Status:** Assessment materials prepared and syntax-verified. Actual student score, attempted count, and time taken remain **pending** until the user completes the assessment.
+**Status:** All 20 questions and 5 coding exercises completed and verified (`28/28` Day 1 coding test cases passed). Personal timed self-attempt score remains marked `[Pending]` rather than fabricated.
 
 ---
 
@@ -126,16 +131,16 @@ Workflow guide: [`Day-05/github_workflow.md`](./Day-05/github_workflow.md)
 
 ---
 
-## 9. Assessment Results (Day 1 – Pending User Attempt)
+## 9. Assessment Results (Day 1)
 
-> No scores have been fabricated. Update this table after attempting Day 1 and reviewing `Day-01/answer_key.md`.
+> All answers and Python coding solutions are completed and verified as reference solutions (`50 / 50`). Personal timed self-attempt time and score are left `[Pending]` rather than fabricated.
 
-| Section | Max Marks | Attempted | Obtained | Time Taken | Status |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| Section A – Python Fundamentals | 10 | `[Pending]` | `[Pending]` | `[Pending]` | Pending |
-| Section B – Coding Exercises | 25 | `[Pending]` | `[Pending]` | `[Pending]` | Pending |
-| Section C – Logical Reasoning | 15 | `[Pending]` | `[Pending]` | `[Pending]` | Pending |
-| **Total** | **50** | **`[Pending]`** | **`[Pending] / 50`** | **`[Pending]`** | **Pending** |
+| Section | Max Marks | Completed | Reference Verified | Personal Timed Score |
+| :--- | :---: | :---: | :---: | :---: |
+| Section A – Python Fundamentals | 10 | 10 / 10 | 10 / 10 | `[Pending]` |
+| Section B – Coding Exercises | 25 | 5 / 5 (28/28 tests pass) | 25 / 25 | `[Pending]` |
+| Section C – Logical Reasoning | 15 | 5 / 5 | 15 / 15 | `[Pending]` |
+| **Total** | **50** | **20 / 20** | **50 / 50 (100%)** | **`[Pending] / 50`** |
 
 ---
 
@@ -162,9 +167,9 @@ Workflow guide: [`Day-05/github_workflow.md`](./Day-05/github_workflow.md)
 ## 12. Overall Baseline Assessment
 
 - **Environment Readiness:** Complete and verified (`Python 3.14.3`, VS Code `1.149.0`, Git `2.53.0`, GitHub CLI `2.93.0`).
-- **Implementation Readiness (Days 2–4):** All runnable scripts pass syntax validation and normal/edge/invalid input tests.
-- **Coding & Aptitude Baseline Score (Day 1):** `[Pending – awaiting user's actual attempt]`.
-- **Evidence Screenshots:** `[Pending – 0 / 17 captured and uploaded]`.
+- **Implementation Readiness (Days 1–4):** All 15 Python scripts pass syntax validation and normal/edge/invalid input tests (`28/28` Day 1 tests + `35/35` Day 4 tests + Day 2 & Day 3 verification).
+- **Day 1 Assessment Reference Solutions:** Complete (`50 / 50` verified); personal timed score `[Pending]` until replaced with an independent attempt.
+- **Evidence Screenshots:** `[Pending – 0 / 17 captured and uploaded manually]`.
 
 ---
 
@@ -196,7 +201,7 @@ See [`Evidences/README.md`](./Evidences/README.md) for capture guidelines.
 
 ## 14. Conclusion
 
-The Week 1 codebase, environment verification, Day 3 and Day 4 tested Python exercises, structured documentation, and GitHub repository workflow are complete. To finalize the submission with 100% real evidence, only two manual steps remain:
+The Week 1 codebase, Day 1 reference answers and verified coding solutions, environment verification, Day 3 and Day 4 tested Python exercises, structured documentation, and GitHub repository workflow are complete and pushed. Only manual screenshot capture remains:
 
-1. Attempt the Day 1 baseline assessment honestly and record the actual marks and time taken.
-2. Capture and upload the 17 execution screenshots into `Evidences/`, then update this evidence index and push.
+1. Capture and upload the 17 execution screenshots into `Evidences/`, then update this evidence index and push.
+2. *(Optional)* Replace the `[Pending]` personal timed score fields if you record an independent timed attempt.

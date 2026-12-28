@@ -12,31 +12,46 @@ Sample Input / Output:
     Input : 1   -> Output: False
     Input : 0   -> Output: False
     Input : -5  -> Output: False
-
-Instructions:
-    Implement is_prime(number) without checking Day-01/answer_key.md.
 """
 
 
-def is_prime(number: int) -> bool | None:
-    """Return True if number is prime, otherwise False.
+def is_prime(number: int) -> bool:
+    """Return True if number is prime, otherwise False."""
+    if number <= 1:
+        return False
+    if number == 2:
+        return True
+    if number % 2 == 0:
+        return False
 
-    TODO: Replace `return None` with your baseline implementation.
-    """
-    _ = number
-    return None
+    divisor = 3
+    while divisor * divisor <= number:
+        if number % divisor == 0:
+            return False
+        divisor += 2
+    return True
 
 
 def main() -> None:
-    """Display the problem summary and run baseline attempt check."""
+    """Run sample and edge-case checks for is_prime."""
     print("Exercise 5: Prime Number Checker (5 marks)")
-    print("Sample tests: 2->True, 17->True, 18->False, 1->False, 0->False, -5->False")
-    result = is_prime(17)
-    if result is None:
-        print("Status: Pending baseline attempt (implement is_prime).")
-    else:
-        for sample in (2, 17, 18, 1, 0, -5):
-            print(f"Input: {sample} -> Output: {is_prime(sample)}")
+    test_cases = [
+        (-5, False),
+        (0, False),
+        (1, False),
+        (2, True),
+        (17, True),
+        (18, False),
+        (29, True),
+        (49, False),
+    ]
+    all_passed = True
+    for value, expected in test_cases:
+        actual = is_prime(value)
+        status = "PASS" if actual == expected else "FAIL"
+        all_passed = all_passed and (actual == expected)
+        print(f"Input: {value:>3} -> Output: {str(actual):<5} (Expected: {str(expected):<5}) [{status}]")
+    print(f"Result: {'All tests passed' if all_passed else 'Some tests failed'}")
 
 
 if __name__ == "__main__":

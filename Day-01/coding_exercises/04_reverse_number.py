@@ -9,31 +9,37 @@ Sample Input / Output:
     Input : 1200  -> Output: 21
     Input : 0     -> Output: 0
     Input : -45   -> Output: -54
-
-Instructions:
-    Implement reverse_number(number) without checking Day-01/answer_key.md.
 """
 
 
-def reverse_number(number: int) -> int | None:
-    """Return the integer obtained by reversing the digits of number.
-
-    TODO: Replace `return None` with your baseline implementation.
-    """
-    _ = number
-    return None
+def reverse_number(number: int) -> int:
+    """Return the integer obtained by reversing the digits of number."""
+    sign = -1 if number < 0 else 1
+    remaining = abs(number)
+    reversed_value = 0
+    while remaining > 0:
+        reversed_value = reversed_value * 10 + (remaining % 10)
+        remaining //= 10
+    return sign * reversed_value
 
 
 def main() -> None:
-    """Display the problem summary and run baseline attempt check."""
+    """Run sample and edge-case checks for reverse_number."""
     print("Exercise 4: Reverse a Number (5 marks)")
-    print("Sample tests: 1234 -> 4321, 1200 -> 21, 0 -> 0, -45 -> -54")
-    result = reverse_number(1234)
-    if result is None:
-        print("Status: Pending baseline attempt (implement reverse_number).")
-    else:
-        for sample in (1234, 1200, 0, -45):
-            print(f"Input: {sample} -> Output: {reverse_number(sample)}")
+    test_cases = [
+        (1234, 4321),
+        (1200, 21),
+        (0, 0),
+        (-45, -54),
+        (7, 7),
+    ]
+    all_passed = True
+    for value, expected in test_cases:
+        actual = reverse_number(value)
+        status = "PASS" if actual == expected else "FAIL"
+        all_passed = all_passed and (actual == expected)
+        print(f"Input: {value:>5} -> Output: {actual:>5} (Expected: {expected:>5}) [{status}]")
+    print(f"Result: {'All tests passed' if all_passed else 'Some tests failed'}")
 
 
 if __name__ == "__main__":

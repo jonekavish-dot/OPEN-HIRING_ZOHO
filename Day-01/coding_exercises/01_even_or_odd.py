@@ -8,31 +8,33 @@ Sample Input / Output:
     Input : 12  -> Output: Even
     Input : 0   -> Output: Even
     Input : -4  -> Output: Even
-
-Instructions:
-    Implement check_even_or_odd(number) without checking Day-01/answer_key.md.
 """
 
 
-def check_even_or_odd(number: int) -> str | None:
-    """Return 'Even' if number is even, 'Odd' if odd.
-
-    TODO: Replace `return None` with your baseline implementation.
-    """
-    _ = number
-    return None
+def check_even_or_odd(number: int) -> str:
+    """Return 'Even' if number is divisible by 2, otherwise 'Odd'."""
+    if number % 2 == 0:
+        return "Even"
+    return "Odd"
 
 
 def main() -> None:
-    """Display the problem summary and run baseline attempt check."""
+    """Run sample and edge-case checks for check_even_or_odd."""
     print("Exercise 1: Even or Odd Checker (5 marks)")
-    print("Sample tests: 7 -> Odd, 12 -> Even, 0 -> Even, -4 -> Even")
-    result = check_even_or_odd(7)
-    if result is None:
-        print("Status: Pending baseline attempt (implement check_even_or_odd).")
-    else:
-        for sample in (7, 12, 0, -4):
-            print(f"Input: {sample} -> Output: {check_even_or_odd(sample)}")
+    test_cases = [
+        (7, "Odd"),
+        (12, "Even"),
+        (0, "Even"),
+        (-4, "Even"),
+        (-9, "Odd"),
+    ]
+    all_passed = True
+    for value, expected in test_cases:
+        actual = check_even_or_odd(value)
+        status = "PASS" if actual == expected else "FAIL"
+        all_passed = all_passed and (actual == expected)
+        print(f"Input: {value:>3} -> Output: {actual:<4} (Expected: {expected}) [{status}]")
+    print(f"Result: {'All tests passed' if all_passed else 'Some tests failed'}")
 
 
 if __name__ == "__main__":

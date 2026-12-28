@@ -8,31 +8,35 @@ Sample Input / Output:
     Input : 10, 25, 15  -> Output: 25
     Input : -5, -2, -9  -> Output: -2
     Input : 7, 7, 3     -> Output: 7
-
-Instructions:
-    Implement largest_of_three(a, b, c) without checking Day-01/answer_key.md.
 """
 
 
-def largest_of_three(a: float, b: float, c: float) -> float | None:
-    """Return the largest of three numbers.
-
-    TODO: Replace `return None` with your baseline implementation.
-    """
-    _ = (a, b, c)
-    return None
+def largest_of_three(a: float, b: float, c: float) -> float:
+    """Return the largest of three numbers using conditional comparisons."""
+    if a >= b and a >= c:
+        return a
+    if b >= a and b >= c:
+        return b
+    return c
 
 
 def main() -> None:
-    """Display the problem summary and run baseline attempt check."""
+    """Run sample and edge-case checks for largest_of_three."""
     print("Exercise 2: Largest of Three Numbers (5 marks)")
-    print("Sample tests: (10,25,15)->25, (-5,-2,-9)->-2, (7,7,3)->7")
-    result = largest_of_three(10, 25, 15)
-    if result is None:
-        print("Status: Pending baseline attempt (implement largest_of_three).")
-    else:
-        for sample in ((10, 25, 15), (-5, -2, -9), (7, 7, 3)):
-            print(f"Input: {sample} -> Output: {largest_of_three(*sample)}")
+    test_cases = [
+        ((10, 25, 15), 25),
+        ((-5, -2, -9), -2),
+        ((7, 7, 3), 7),
+        ((4, 4, 4), 4),
+        ((3.5, 3.2, 3.9), 3.9),
+    ]
+    all_passed = True
+    for values, expected in test_cases:
+        actual = largest_of_three(*values)
+        status = "PASS" if actual == expected else "FAIL"
+        all_passed = all_passed and (actual == expected)
+        print(f"Input: {str(values):<16} -> Output: {actual} (Expected: {expected}) [{status}]")
+    print(f"Result: {'All tests passed' if all_passed else 'Some tests failed'}")
 
 
 if __name__ == "__main__":

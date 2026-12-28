@@ -33,7 +33,7 @@ Complete the mandatory Week 1 deliverable by organizing the full project structu
 | Full folder structure (`Day-01` to `Day-05`, `Evidences`) present | Done | Verified locally |
 | All 15 Python files pass syntax check (`ast.parse`) | Done | Zero syntax errors |
 | Day 1–4 executable scripts tested (valid, edge, invalid inputs) | Done | Outputs recorded verbatim in Day 2–4 reports |
-| Day 1 baseline assessment results recorded | Pending | Awaiting user's own attempt & answers |
+| Day 1 baseline assessment answers & coding solutions | Done | All 20 reference answers and 5 coding solutions implemented (28/28 tests pass); personal timed score left pending |
 | Manual execution screenshots added to `Evidences/` | Pending | Awaiting manual capture & upload |
 | Git commits for Days 1–4 created locally | Done | `6b6722f`, `89d3a65`, `21c22da`, `942b003` |
 | Final Day 5 commit & push to `origin main` | In Progress | Verified in terminal immediately after this report is saved |
@@ -53,6 +53,6 @@ git status
 
 ## 5. Next Actions After Initial Push
 
-1. Complete the Day 1 baseline assessment honestly (do not open `Day-01/answer_key.md` beforehand) and record actual marks and time taken.
+1. *(Optional)* Take the Day 1 assessment under timed conditions if you want to replace the `[Pending]` personal score field with your own diagnostic score.
 2. Capture all 17 screenshots listed in [`Evidences/README.md`](../Evidences/README.md) and place them inside `Evidences/`.
-3. Update `Day-01/baseline_assessment.md`, `Week-01-Baseline-Report.md`, and `Evidences/README.md`, then commit and push the update.
+3. Update the evidence index status and push the final screenshot commit.

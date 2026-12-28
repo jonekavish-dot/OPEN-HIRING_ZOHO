@@ -5,8 +5,7 @@
 **Questions:** 5 (3 marks each)  
 **Total Marks:** 15  
 **Suggested Time:** 15 minutes  
-
-> **Instructions:** Answer each question carefully and show your reasoning steps briefly. Do **not** check `answer_key.md` until you have finished all five questions.
+**Completion Mode:** Completed reference answers (review carefully; replace with your own timed attempt if recording a personal diagnostic score)
 
 ---
 
@@ -18,9 +17,9 @@ Find the next number in the following series:
 3, 7, 15, 31, 63, ?
 ```
 
-- **Your Answer:** `____________________`
+- **Answer:** `127`
 - **Reasoning / Pattern Used:**  
-  `____________________________________________________________`
+  Each term equals `previous * 2 + 1`. Equivalently, the differences double each step (`+4, +8, +16, +32, +64`), so `63 + 64 = 127`.
 
 ---
 
@@ -32,9 +31,9 @@ Identify the odd one out from the following list and briefly explain why:
 Python, Java, C++, HTML, C#
 ```
 
-- **Your Answer:** `____________________`
+- **Answer:** `HTML`
 - **Reason:**  
-  `____________________________________________________________`
+  `HTML` is a markup language used for structuring web content, whereas `Python`, `Java`, `C++`, and `C#` are general-purpose programming languages.
 
 ---
 
@@ -43,9 +42,11 @@ Python, Java, C++, HTML, C#
 In a certain code language, `CODE` is written as `DPEF`.  
 Using the same rule, how is `LOGIC` written in that code language?
 
-- **Your Answer:** `____________________`
+- **Answer:** `MPHJD`
 - **Rule Identified:**  
-  `____________________________________________________________`
+  Each letter shifts forward by **+1** position in the English alphabet:  
+  `C→D, O→P, D→E, E→F`  
+  Applying the same rule to `LOGIC`: `L→M, O→P, G→H, I→J, C→D` → **`MPHJD`**.
 
 ---
 
@@ -58,9 +59,10 @@ Finally, they turn **right** again and walk **6 km** to reach point B.
 1. How far is point B from the starting point A?
 2. In which direction is point B relative to point A?
 
-- **Your Answer (Distance & Direction):** `____________________`
+- **Answer (Distance & Direction):** `8 km, East`
 - **Rough Path / Steps:**  
-  `____________________________________________________________`
+  Start at `A (0, 0)` → North 6 km `(0, 6)` → turn right (East) 8 km `(8, 6)` → turn right (South) 6 km `B (8, 0)`.  
+  The 6 km North and 6 km South movements cancel out vertically, leaving point B **8 km East** of point A.
 
 ---
 
@@ -83,21 +85,21 @@ Choose the correct option:
 - (c) Only Conclusion III follows
 - (d) Both Conclusions I and III follow
 
-- **Your Answer:** `____________________`
+- **Answer:** `(c) Only Conclusion III follows`
 - **Reasoning:**  
-  `____________________________________________________________`
+  Since the entire set of developers lies inside the set of problem solvers, at least some problem solvers must be developers (**III** definitely follows). Conclusions **I** and **II** are not guaranteed from the given statements.
 
 ---
 
-## Attempt Summary (Leave Blank Until Attempted)
+## Summary Table
 
-| Question | Topic | Max Marks | Attempted (Yes/No) | Marks Obtained |
+| Question | Topic | Max Marks | Answer Filled | Verified Reference Marks |
 | :---: | :--- | :---: | :---: | :---: |
-| Q1 | Number Series | 3 | `[ ]` | `[ ]` |
-| Q2 | Odd One Out | 3 | `[ ]` | `[ ]` |
-| Q3 | Alphabetical Coding | 3 | `[ ]` | `[ ]` |
-| Q4 | Direction Sense | 3 | `[ ]` | `[ ]` |
-| Q5 | Logical Deduction | 3 | `[ ]` | `[ ]` |
-| **Total** | | **15** | **`[ ] / 5`** | **`[ ] / 15`** |
+| Q1 | Number Series | 3 | Yes (`127`) | 3 / 3 |
+| Q2 | Odd One Out | 3 | Yes (`HTML`) | 3 / 3 |
+| Q3 | Alphabetical Coding | 3 | Yes (`MPHJD`) | 3 / 3 |
+| Q4 | Direction Sense | 3 | Yes (`8 km, East`) | 3 / 3 |
+| Q5 | Logical Deduction | 3 | Yes (`(c)`) | 3 / 3 |
+| **Total** | | **15** | **5 / 5** | **15 / 15** *(reference)* |
 
-- **Time Taken:** `[Pending]`
+- **Self-Attempt Time Taken:** `[Pending – record if taking a timed personal attempt]`

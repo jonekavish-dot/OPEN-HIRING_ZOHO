@@ -1,75 +1,88 @@
-"""Day 1 - Python Fundamentals Baseline Questions (10 Marks).
+"""Day 1 - Python Fundamentals Baseline Assessment (10 Marks).
 
-Displays the 10 beginner-level Python fundamentals questions without
-revealing answers. Record your responses in Day-01/baseline_assessment.md
-and evaluate them later using the separate Day-01/answer_key.md.
+Displays all 10 beginner-level Python fundamentals questions alongside
+their verified answers and brief explanations (reference key in
+Day-01/answer_key.md).
 """
 
-QUESTIONS = [
+QUESTIONS_AND_ANSWERS = [
     (
         "Q1 [Variables & Data Types]",
-        "What is the output of:\n    print(type(3.14))",
+        "print(type(3.14))",
+        "<class 'float'>",
+        "3.14 contains a decimal point, so Python treats it as float.",
     ),
     (
         "Q2 [Variables & Data Types]",
-        "Which is a valid Python variable name?\n"
-        "    (a) 2value   (b) user-name   (c) total_marks   (d) class",
+        "Valid variable name: (a) 2value (b) user-name (c) total_marks (d) class",
+        "(c) total_marks",
+        "Identifiers cannot start with a digit, contain '-', or be keywords.",
     ),
     (
         "Q3 [Arithmetic Operators]",
-        "What is the output of:\n    print(2 + 3 * 4)",
+        "print(2 + 3 * 4)",
+        "14",
+        "Multiplication has higher precedence than addition: 2 + 12 = 14.",
     ),
     (
         "Q4 [Arithmetic Operators]",
-        "What is the output of:\n    print(2 ** 3 + 5)",
+        "print(2 ** 3 + 5)",
+        "13",
+        "Exponentiation runs first: 2 ** 3 = 8, then 8 + 5 = 13.",
     ),
     (
         "Q5 [Floor Division & Modulus]",
-        "What is the output of:\n    print(17 // 5)",
+        "print(17 // 5)",
+        "3",
+        "// returns the integer quotient (17 = 5 * 3 + 2).",
     ),
     (
         "Q6 [Floor Division & Modulus]",
-        "What is the output of:\n    print(17 % 5)",
+        "print(17 % 5)",
+        "2",
+        "% returns the remainder (17 = 5 * 3 + 2).",
     ),
     (
         "Q7 [String Operations]",
-        'What is the output of:\n    print("Zoho" * 2 + "!")',
+        'print("Zoho" * 2 + "!")',
+        "ZohoZoho!",
+        "* repeats the string twice and + concatenates '!'.",
     ),
     (
         "Q8 [String Operations]",
-        'What is the output of:\n    word = "Python"\n    print(word[1:4])',
+        'word = "Python"; print(word[1:4])',
+        "yth",
+        "Slice [1:4] includes indices 1, 2, 3 and excludes index 4.",
     ),
     (
         "Q9 [Input & Output]",
-        "What data type does Python's input() function always return?",
+        "Data type always returned by input()?",
+        "str (<class 'str'>)",
+        "input() always returns user input as a string.",
     ),
     (
         "Q10 [Input & Output]",
-        "If a user types 20, what happens when this runs?\n"
-        '    age = input("Enter age: ")\n    print(age + 1)',
+        'age = input("Enter age: "); print(age + 1)  # user enters 20',
+        "TypeError",
+        "Cannot add int (1) to str ('20') without converting via int(age).",
     ),
 ]
 
 
 def main() -> None:
-    """Print the Day 1 Python fundamentals baseline questionnaire."""
-    print("=" * 60)
+    """Print the 10 Python fundamentals questions with verified answers."""
+    print("=" * 65)
     print("ZOHO CHALLENGE - DAY 1: PYTHON FUNDAMENTALS (10 MARKS)")
-    print("=" * 60)
-    print("Instructions: Answer each question (1 mark each).")
-    print("Do NOT check Day-01/answer_key.md until finished.\n")
-
-    for prompt_title, question_text in QUESTIONS:
-        print(f"{prompt_title}")
-        print(f"  {question_text}")
-        print("  Your Answer: ____________________\n")
-
-    print("-" * 60)
-    print("Total Questions : 10 (10 marks)")
-    print("Record answers  : Day-01/baseline_assessment.md")
-    print("Answer key      : Day-01/answer_key.md (open after attempting)")
-    print("Status          : Pending user attempt")
-    print("=" * 60)
+    print("=" * 65)
+    for title, prompt, answer, note in QUESTIONS_AND_ANSWERS:
+        print(f"{title}")
+        print(f"  Question : {prompt}")
+        print(f"  Answer   : {answer}")
+        print(f"  Reason   : {note}\n")
+    print("-" * 65)
+    print("Reference Answers Verified : 10 / 10 (10 marks)")
+    print("Note: Separate key also maintained in Day-01/answer_key.md")
+    print("=" * 65)
 
 
 if __name__ == "__main__":

@@ -84,7 +84,7 @@ Zoho-Coding-Challenges/
 
 | Day | Focus | Deliverable | Status |
 | :-: | :--- | :--- | :---: |
-| Day 1 | Programming & Logic Baseline Assessment (50 marks) | Question sets, starter coding files, separate answer key | Ready (Score pending user attempt) |
+| Day 1 | Programming & Logic Baseline Assessment (50 marks) | Fundamentals script, 5 solved coding exercises (28/28 tests pass), logical reasoning + answer key | Completed (Reference solutions; screenshots pending) |
 | Day 2 | Development Environment Setup & Verification | `environment_setup.md`, `test_program.py` | Verified |
 | Day 3 | Variables, Data Types & Input/Output | 3 Python scripts + `baseline_report.md` | Completed & Tested |
 | Day 4 | Five Conditional & Loop Exercises | 5 Python scripts + `baseline_report.md` | Completed & Tested |
