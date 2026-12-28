@@ -169,7 +169,7 @@ Workflow guide: [`Day-05/github_workflow.md`](./Day-05/github_workflow.md)
 - **Environment Readiness:** Complete and verified (`Python 3.14.3`, VS Code `1.149.0`, Git `2.53.0`, GitHub CLI `2.93.0`).
 - **Implementation Readiness (Days 1–4):** All 15 Python scripts pass syntax validation and normal/edge/invalid input tests (`28/28` Day 1 tests + `35/35` Day 4 tests + Day 2 & Day 3 verification).
 - **Day 1 Assessment Reference Solutions:** Complete (`50 / 50` verified); personal timed score `[Pending]` until replaced with an independent attempt.
-- **Evidence Screenshots:** `17 / 20 uploaded` (all Day 1–4 screenshots committed; 3 Day 5 screenshots pending).
+- **Evidence Screenshots:** `22 / 22 uploaded` (all Days 1–5 screenshots captured manually and pushed to GitHub).
 
 ---
 
@@ -194,9 +194,11 @@ Workflow guide: [`Day-05/github_workflow.md`](./Day-05/github_workflow.md)
 | Day 4 | `Evidences/Day-04-Number-Classification.png` | Uploaded |
 | Day 4 | `Evidences/Day-04-Multiplication-Table.png` | Uploaded |
 | Day 4 | `Evidences/Day-04-Prime-Number.png` | Uploaded |
-| Day 5 | `Evidences/Day-05-Git-Commit-Push.png` | Pending |
-| Day 5 | `Evidences/Day-05-GitHub-Repository.png` | Pending |
-| Day 5 | `Evidences/Day-05-Week-01-Baseline-Report.png` | Pending |
+| Day 5 | `Evidences/Day-05-Git-Commit-Push.png` | Uploaded |
+| Day 5 | `Evidences/Day-05-GitHub-Repository.png` | Uploaded |
+| Day 5 | `Evidences/Day-05-Week-01-Baseline-Report-Part1.png` | Uploaded |
+| Day 5 | `Evidences/Day-05-Week-01-Baseline-Report-Part2.png` | Uploaded |
+| Day 5 | `Evidences/Day-05-Week-01-Baseline-Report-Part3.png` | Uploaded |
 
 See [`Evidences/README.md`](./Evidences/README.md) for capture guidelines.
 
@@ -204,7 +206,6 @@ See [`Evidences/README.md`](./Evidences/README.md) for capture guidelines.
 
 ## 14. Conclusion
 
-The Week 1 codebase, Day 1 reference answers and verified coding solutions, environment verification, Day 3 and Day 4 tested Python exercises, all 17 Day 1–4 screenshots, structured documentation, and GitHub repository workflow are complete and pushed. Only the 3 Day 5 screenshots remain:
+The Week 1 codebase, Day 1 reference answers and verified coding solutions, environment verification, Day 3 and Day 4 tested Python exercises, all **22 / 22** Days 1–5 screenshots, structured documentation, and GitHub repository workflow are complete and published at `https://github.com/jonekavish-dot/OPEN-HIRING_ZOHO`.
 
-1. Capture and upload the 3 Day 5 screenshots into `Evidences/`, then update this evidence index and push.
-2. *(Optional)* Replace the `[Pending]` personal timed score fields if you record an independent timed attempt.
+*(Optional)* Replace the `[Pending]` personal timed score fields in `Day-01/baseline_assessment.md` if you record an independent timed attempt.

@@ -24,11 +24,13 @@ No placeholder or generated images are placed here.
 | Day 4 | `Day-04-Number-Classification.png` | Terminal output of `python Day-04/03_number_check.py` | Uploaded |
 | Day 4 | `Day-04-Multiplication-Table.png` | Terminal output of `python Day-04/04_pattern_or_series.py` | Uploaded |
 | Day 4 | `Day-04-Prime-Number.png` | Terminal output of `python Day-04/05_combined_logic.py` | Uploaded |
-| Day 5 | `Day-05-Git-Commit-Push.png` | Terminal output of `git status`, `git log --oneline --decorate`, and push confirmation | Pending |
-| Day 5 | `Day-05-GitHub-Repository.png` | Browser view of `https://github.com/jonekavish-dot/OPEN-HIRING_ZOHO` | Pending |
-| Day 5 | `Day-05-Week-01-Baseline-Report.png` | `Week-01-Baseline-Report.md` rendered on GitHub (or VS Code preview) | Pending |
+| Day 5 | `Day-05-Git-Commit-Push.png` | Terminal output of `git status`, `git log --oneline --decorate`, and push confirmation | Uploaded |
+| Day 5 | `Day-05-GitHub-Repository.png` | Browser view of `https://github.com/jonekavish-dot/OPEN-HIRING_ZOHO` | Uploaded |
+| Day 5 | `Day-05-Week-01-Baseline-Report-Part1.png` | `Week-01-Baseline-Report.md` rendered on GitHub (Part 1) | Uploaded |
+| Day 5 | `Day-05-Week-01-Baseline-Report-Part2.png` | `Week-01-Baseline-Report.md` rendered on GitHub (Part 2) | Uploaded |
+| Day 5 | `Day-05-Week-01-Baseline-Report-Part3.png` | `Week-01-Baseline-Report.md` rendered on GitHub (Part 3) | Uploaded |
 
-**Progress:** `17 / 20` screenshot files uploaded (all Day 1–4 evidences uploaded; 3 Day 5 evidences remaining).
+**Progress:** `22 / 22` screenshot files uploaded (all Days 1–5 complete).
 
 ## Privacy Reminder
 

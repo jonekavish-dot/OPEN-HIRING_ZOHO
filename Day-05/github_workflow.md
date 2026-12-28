@@ -85,6 +85,8 @@ Note: The prompt initially suggested naming the repository `Zoho-Coding-Challeng
 
 | Suggested Filename | What to Capture | Status |
 | :--- | :--- | :---: |
-| `Evidences/Day-05-Git-Commit-Push.png` | Terminal showing `git log --oneline` and push/status output | Pending |
-| `Evidences/Day-05-GitHub-Repository.png` | Browser view of `https://github.com/jonekavish-dot/OPEN-HIRING_ZOHO` | Pending |
-| `Evidences/Day-05-Week-01-Baseline-Report.png` | Rendered `Week-01-Baseline-Report.md` on GitHub or VS Code | Pending |
+| `Evidences/Day-05-Git-Commit-Push.png` | Terminal showing `git log --oneline` and push/status output | Uploaded |
+| `Evidences/Day-05-GitHub-Repository.png` | Browser view of `https://github.com/jonekavish-dot/OPEN-HIRING_ZOHO` | Uploaded |
+| `Evidences/Day-05-Week-01-Baseline-Report-Part1.png` | Rendered `Week-01-Baseline-Report.md` on GitHub (Part 1) | Uploaded |
+| `Evidences/Day-05-Week-01-Baseline-Report-Part2.png` | Rendered `Week-01-Baseline-Report.md` on GitHub (Part 2) | Uploaded |
+| `Evidences/Day-05-Week-01-Baseline-Report-Part3.png` | Rendered `Week-01-Baseline-Report.md` on GitHub (Part 3) | Uploaded |

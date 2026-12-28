@@ -84,7 +84,7 @@ Zoho-Coding-Challenges/
 
 | Day | Focus | Deliverable | Status |
 | :-: | :--- | :--- | :---: |
-| Day 1 | Programming & Logic Baseline Assessment (50 marks) | Fundamentals script, 5 solved coding exercises (28/28 tests pass), logical reasoning + answer key | Completed (Reference solutions; screenshots pending) |
+| Day 1 | Programming & Logic Baseline Assessment (50 marks) | Fundamentals script, 5 solved coding exercises (28/28 tests pass), logical reasoning + answer key | Complete (6 screenshots) |
 | Day 2 | Development Environment Setup & Verification | `environment_setup.md`, `test_program.py` | Verified |
 | Day 3 | Variables, Data Types & Input/Output | 3 Python scripts + `baseline_report.md` | Completed & Tested |
 | Day 4 | Five Conditional & Loop Exercises | 5 Python scripts + `baseline_report.md` | Completed & Tested |
@@ -123,8 +123,8 @@ python Day-04/05_combined_logic.py
 
 ## 6. Evidence Folder
 
-Real execution screenshots are captured manually and stored in [`Evidences/`](./Evidences/).  
-See [`Evidences/README.md`](./Evidences/README.md) for the exact 17-file screenshot checklist and privacy reminder. No placeholder or fabricated images are included.
+Real execution screenshots captured manually are stored in [`Evidences/`](./Evidences/) (**22 / 22 screenshots uploaded** across Days 1–5).  
+See [`Evidences/README.md`](./Evidences/README.md) for the complete screenshot index. No placeholder or fabricated images are included.
 
 ---
 
