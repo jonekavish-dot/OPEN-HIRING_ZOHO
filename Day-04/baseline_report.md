@@ -119,8 +119,8 @@ Multiplication Table for 5 (1 to 10):
 
 | Suggested Filename | What to Capture | Status |
 | :--- | :--- | :---: |
-| `Evidences/Day-04-Even-Odd.png` | Terminal output of `python Day-04/01_even_odd.py` | Pending |
-| `Evidences/Day-04-Largest-Three.png` | Terminal output of `python Day-04/02_largest_of_three.py` | Pending |
-| `Evidences/Day-04-Number-Classification.png` | Terminal output of `python Day-04/03_number_check.py` | Pending |
-| `Evidences/Day-04-Multiplication-Table.png` | Terminal output of `python Day-04/04_pattern_or_series.py` | Pending |
-| `Evidences/Day-04-Prime-Number.png` | Terminal output of `python Day-04/05_combined_logic.py` | Pending |
+| `Evidences/Day-04-Even-Odd.png` | Terminal output of `python Day-04/01_even_odd.py` | Uploaded |
+| `Evidences/Day-04-Largest-Three.png` | Terminal output of `python Day-04/02_largest_of_three.py` | Uploaded |
+| `Evidences/Day-04-Number-Classification.png` | Terminal output of `python Day-04/03_number_check.py` | Uploaded |
+| `Evidences/Day-04-Multiplication-Table.png` | Terminal output of `python Day-04/04_pattern_or_series.py` | Uploaded |
+| `Evidences/Day-04-Prime-Number.png` | Terminal output of `python Day-04/05_combined_logic.py` | Uploaded |

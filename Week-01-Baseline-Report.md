@@ -169,7 +169,7 @@ Workflow guide: [`Day-05/github_workflow.md`](./Day-05/github_workflow.md)
 - **Environment Readiness:** Complete and verified (`Python 3.14.3`, VS Code `1.149.0`, Git `2.53.0`, GitHub CLI `2.93.0`).
 - **Implementation Readiness (Days 1–4):** All 15 Python scripts pass syntax validation and normal/edge/invalid input tests (`28/28` Day 1 tests + `35/35` Day 4 tests + Day 2 & Day 3 verification).
 - **Day 1 Assessment Reference Solutions:** Complete (`50 / 50` verified); personal timed score `[Pending]` until replaced with an independent attempt.
-- **Evidence Screenshots:** `[Pending – 0 / 17 captured and uploaded manually]`.
+- **Evidence Screenshots:** `17 / 20 uploaded` (all Day 1–4 screenshots committed; 3 Day 5 screenshots pending).
 
 ---
 
@@ -177,20 +177,23 @@ Workflow guide: [`Day-05/github_workflow.md`](./Day-05/github_workflow.md)
 
 | Day | Filename | Status |
 | :-: | :--- | :---: |
-| Day 1 | `Evidences/Day-01-Baseline-Assessment.png` | Pending |
-| Day 1 | `Evidences/Day-01-Python-Fundamentals.png` | Pending |
-| Day 1 | `Evidences/Day-01-Logical-Reasoning.png` | Pending |
-| Day 2 | `Evidences/Day-02-Python-Version.png` | Pending |
-| Day 2 | `Evidences/Day-02-VSCode-Environment.png` | Pending |
-| Day 2 | `Evidences/Day-02-Test-Program.png` | Pending |
-| Day 3 | `Evidences/Day-03-Variables-DataTypes.png` | Pending |
-| Day 3 | `Evidences/Day-03-Input-Output.png` | Pending |
-| Day 3 | `Evidences/Day-03-Type-Conversion.png` | Pending |
-| Day 4 | `Evidences/Day-04-Even-Odd.png` | Pending |
-| Day 4 | `Evidences/Day-04-Largest-Three.png` | Pending |
-| Day 4 | `Evidences/Day-04-Number-Classification.png` | Pending |
-| Day 4 | `Evidences/Day-04-Multiplication-Table.png` | Pending |
-| Day 4 | `Evidences/Day-04-Prime-Number.png` | Pending |
+| Day 1 | `Evidences/Day-01-Baseline-Assessment-Part1.png` | Uploaded |
+| Day 1 | `Evidences/Day-01-Baseline-Assessment-Part2.png` | Uploaded |
+| Day 1 | `Evidences/Day-01-Baseline-Assessment-Part3.png` | Uploaded |
+| Day 1 | `Evidences/Day-01-Python-Fundamentals.png` | Uploaded |
+| Day 1 | `Evidences/Day-01-Logical-Reasoning-Part1.png` | Uploaded |
+| Day 1 | `Evidences/Day-01-Logical-Reasoning-Part2.png` | Uploaded |
+| Day 2 | `Evidences/Day-02-Python-Version.png` | Uploaded |
+| Day 2 | `Evidences/Day-02-VSCode-Environment.png` | Uploaded |
+| Day 2 | `Evidences/Day-02-Test-Program.png` | Uploaded |
+| Day 3 | `Evidences/Day-03-Variables-DataTypes.png` | Uploaded |
+| Day 3 | `Evidences/Day-03-Input-Output.png` | Uploaded |
+| Day 3 | `Evidences/Day-03-Type-Conversion.png` | Uploaded |
+| Day 4 | `Evidences/Day-04-Even-Odd.png` | Uploaded |
+| Day 4 | `Evidences/Day-04-Largest-Three.png` | Uploaded |
+| Day 4 | `Evidences/Day-04-Number-Classification.png` | Uploaded |
+| Day 4 | `Evidences/Day-04-Multiplication-Table.png` | Uploaded |
+| Day 4 | `Evidences/Day-04-Prime-Number.png` | Uploaded |
 | Day 5 | `Evidences/Day-05-Git-Commit-Push.png` | Pending |
 | Day 5 | `Evidences/Day-05-GitHub-Repository.png` | Pending |
 | Day 5 | `Evidences/Day-05-Week-01-Baseline-Report.png` | Pending |
@@ -201,7 +204,7 @@ See [`Evidences/README.md`](./Evidences/README.md) for capture guidelines.
 
 ## 14. Conclusion
 
-The Week 1 codebase, Day 1 reference answers and verified coding solutions, environment verification, Day 3 and Day 4 tested Python exercises, structured documentation, and GitHub repository workflow are complete and pushed. Only manual screenshot capture remains:
+The Week 1 codebase, Day 1 reference answers and verified coding solutions, environment verification, Day 3 and Day 4 tested Python exercises, all 17 Day 1–4 screenshots, structured documentation, and GitHub repository workflow are complete and pushed. Only the 3 Day 5 screenshots remain:
 
-1. Capture and upload the 17 execution screenshots into `Evidences/`, then update this evidence index and push.
+1. Capture and upload the 3 Day 5 screenshots into `Evidences/`, then update this evidence index and push.
 2. *(Optional)* Replace the `[Pending]` personal timed score fields if you record an independent timed attempt.

@@ -129,6 +129,6 @@ Conversion Error: could not convert input to number (invalid literal for int() w
 
 | Suggested Filename | What to Capture | Status |
 | :--- | :--- | :---: |
-| `Evidences/Day-03-Variables-DataTypes.png` | Terminal output of `python Day-03/01_variables_datatypes.py` | Pending |
-| `Evidences/Day-03-Input-Output.png` | Terminal output of `python Day-03/02_input_output.py` | Pending |
-| `Evidences/Day-03-Type-Conversion.png` | Terminal output of `python Day-03/03_type_conversion.py` | Pending |
+| `Evidences/Day-03-Variables-DataTypes.png` | Terminal output of `python Day-03/01_variables_datatypes.py` | Uploaded |
+| `Evidences/Day-03-Input-Output.png` | Terminal output of `python Day-03/02_input_output.py` | Uploaded |
+| `Evidences/Day-03-Type-Conversion.png` | Terminal output of `python Day-03/03_type_conversion.py` | Uploaded |

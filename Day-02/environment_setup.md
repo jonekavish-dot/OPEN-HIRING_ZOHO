@@ -121,6 +121,6 @@ No blocking setup errors were encountered.
 
 | Suggested Filename | What to Capture | Status |
 | :--- | :--- | :---: |
-| `Evidences/Day-02-Python-Version.png` | Terminal showing `python --version`, `git --version`, `code --version` | Pending |
-| `Evidences/Day-02-VSCode-Environment.png` | VS Code Extensions pane showing installed Python extensions | Pending |
-| `Evidences/Day-02-Test-Program.png` | Terminal execution output of `python Day-02/test_program.py` | Pending |
+| `Evidences/Day-02-Python-Version.png` | Terminal showing `python --version`, `git --version`, `code --version` | Uploaded |
+| `Evidences/Day-02-VSCode-Environment.png` | VS Code Extensions pane showing installed Python extensions | Uploaded |
+| `Evidences/Day-02-Test-Program.png` | Terminal execution output of `python Day-02/test_program.py` | Uploaded |
